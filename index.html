@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Halaman Wisata</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #e6f0ff;
+        }
+
+        .header{
+            background-color: #d915af;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .container{
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .sidebar{
+            width: 25%;
+            background-color: #823939;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .sidebar h3{
+            margin-bottom: 15px;
+        }
+
+        .sidebar ul{
+            list-style: none;
+        }
+
+        .sidebar ul li{
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul li a{
+            display: block;
+            background-color: #ef68bf;
+            padding: 10px;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .sidebar ul li a:hover{
+            background-color: #ff99dd;
+        }
+
+        .content{
+            width: 75%;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .content h2{
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .content p{
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .gambar{
+            width: 100%;
+            max-width: 500px;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .gambar img{
+            width: 100%;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .footer{
+            background-color: #3399ff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 10px;
+        }
+
+        /* Responsive HP */
+
+        @media(max-width: 768px){
+
+            .container{
+                flex-direction: column;
+            }
+
+            .sidebar,
+            .content{
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        HALAMAN WISATA
+    </div>
+
+    <div class="container">
+
+        <div class="sidebar">
+
+            <h3>Menu</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+
+        </div>
+
+        <div class="content">
+
+            <h2>Taman Mini Indonesia Indah</h2>
+
+            <p>
+                Taman Mini Indonesia Indah (TMII) adalah tempat wisata budaya
+                yang berada di Jakarta. TMII menampilkan berbagai rumah adat,
+                budaya, pakaian tradisional, dan kekayaan Indonesia dari
+                berbagai provinsi.
+            </p>
+
+            <div class="gambar">
+                <img src="Istana-anak-Indonesia-Taman-Mini-Indonesia-Indah.jpg" alt="TMII">
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Shafira Dwi Rahmadani 231011450239
+    </div>
+
+</body>
+
+</html>
+
